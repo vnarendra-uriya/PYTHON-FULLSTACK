@@ -1,0 +1,60 @@
+div.section1 {
+  color: black;
+  background-color: blue;
+}
+div.section2 {
+  color: white;
+  background-color: green;
+}
+div.section3 {
+  color: pink;
+  background-color: gray;
+}
+div.section4 {
+  color: purple;
+  background-color: orange;
+}
+div.section5 {
+  color: blue;
+  background-color: lightgray;
+}
+div.section6 {
+  color: green;
+  background-color: lightgreen;
+}
+.section1 {
+  h1 {
+    color: red;
+    background-color: yellow;
+  }
+}
+.section2 {
+  h1 {
+    color: yellow;
+    background-color: black;
+  }
+}
+.section3 {
+  h1 {
+    color: orange;
+    background-color: purple;
+  }
+}
+.section4 {
+  h1 {
+    color: gray;
+    background-color: pink;
+  }
+}
+.section5 {
+  h1 {
+    color: lightgray;
+    background-color: blue;
+  }
+}
+.section6 {
+  h1 {
+    color: lightgreen;
+    background-color: green;
+  }
+}

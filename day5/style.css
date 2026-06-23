@@ -1,0 +1,14 @@
+* {
+  color: red;
+}
+h1,
+p {
+  color: blue;
+  text-decoration: underline;
+}
+h1#e {
+  color: green;
+}
+h1#p {
+  color: yellow;
+}
