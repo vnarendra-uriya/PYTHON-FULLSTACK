@@ -1,4 +1,7 @@
 # 🚀 PYTHON-FULLSTACK
+<p align="center">
+  <img src="assets/github_banner_under_1mb.jpg" alt="PYTHON FULL STACK Banner" width="100%">
+</p>
 
 A comprehensive collection of Full Stack Development projects, exercises, and practice programs covering HTML, CSS, JavaScript, Python, SQL, Git, and modern web development concepts.
 
